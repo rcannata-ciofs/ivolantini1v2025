@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografica Volantini Vendite</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 p-4 md:p-10 min-h-screen">
+    <!-- Palette: Energetic & Playful (Adapted: Indigo, Teal, Amber) -->
+
+    <div class="max-w-7xl mx-auto">
+
+        <header class="text-center mb-12 bg-white p-6 rounded-xl shadow-lg">
+            <h1 class="text-4xl md:text-6xl font-black text-indigo-700 mb-2">📢 INFOGRAFICA VOLANTINI</h1>
+            <p class="text-2xl md:text-3xl text-gray-700 font-semibold">Le 4 Regole per i Volantini di Successo</p>
+            <p class="text-lg text-gray-500 mt-4 max-w-3xl mx-auto">Questa guida super veloce spiega i formati e le tipologie essenziali per il settore delle vendite.</p>
+        </header>
+
+        <!-- Sezione Formati -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold text-center text-teal-600 mb-6 py-2 border-b-4 border-teal-200 uppercase tracking-wider">
+                1. I FORMATI (Quanto sono GRANDI?)
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                <div class="bg-white rounded-xl shadow-xl p-6 transition-all duration-300 hover:shadow-2xl border-l-4 border-teal-500">
+                    <h3 class="text-3xl font-extrabold mb-3 flex items-center text-gray-700">
+                        <span class="text-4xl mr-3 text-teal-500">📰</span> A5 (Il Volantino Classico)
+                    </h3>
+                    <ul class="list-none space-y-3 pl-2 text-lg">
+                        <li><strong>Com'è:</strong> Grande come **metà foglio di quaderno** (A4 tagliato a metà). È il formato <strong class="text-teal-700">più usato</strong>.</li>
+                        <li><strong>A cosa serve:</strong> Perfetto per messaggi chiari, per mostrare una foto grande e dare un'idea veloce.</li>
+                        <li><strong>Perché si usa:</strong> È economico da stampare e si vede bene anche da lontano.</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-xl p-6 transition-all duration-300 hover:shadow-2xl border-l-4 border-teal-500">
+                    <h3 class="text-3xl font-extrabold mb-3 flex items-center text-gray-700">
+                        <span class="text-4xl mr-3 text-teal-500">🎟️</span> A6 (Il Volantino Tascabile)
+                    </h3>
+                    <ul class="list-none space-y-3 pl-2 text-lg">
+                        <li><strong>Com'è:</strong> Piccolo come una **cartolina** o un biglietto.</li>
+                        <li><strong>A cosa serve:</strong> Ottimo per i "coupon" o per le offerte veloci. È facile da mettere in tasca o in borsa.</li>
+                        <li><strong>Perché si usa:</strong> Funziona bene come "promemoria" da non perdere o come <em>biglietto</em> per uno sconto.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sezione Tipologie -->
+        <section class="mb-12">
+            <h2 class="text-3xl font-bold text-center text-indigo-600 mb-6 py-2 border-b-4 border-indigo-200 uppercase tracking-wider">
+                2. LE TIPOLOGIE (Cosa DEVONO comunicare?)
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <!-- 1. Offerta / Promozione -->
+                <div class="bg-white rounded-xl shadow-xl p-6 border-t-8 border-red-500 hover:shadow-2xl">
+                    <h3 class="text-2xl font-black mb-3 text-red-600 flex items-center">
+                        <span class="text-3xl mr-2">💰</span> OFFERTA / PROMOZIONE
+                    </h3>
+                    <ul class="list-none space-y-2 text-base">
+                        <li><strong>Obiettivo:</strong> Far comprare <strong class="text-red-700">subito!</strong></li>
+                        <li><strong>Cosa contiene:</strong> Sconti (<span class="bg-red-100 text-red-700 font-bold p-0.5 rounded">-50%</span>), prezzi bassi e la data di scadenza.</li>
+                        <li class="bg-red-50 p-2 rounded-lg mt-2 italic border-l-2 border-red-300">
+                            **Esempio:** "Solo per 3 giorni: Smartphone a 99€!"
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 2. Informativo / Evento -->
+                <div class="bg-white rounded-xl shadow-xl p-6 border-t-8 border-sky-500 hover:shadow-2xl">
+                    <h3 class="text-2xl font-black mb-3 text-sky-600 flex items-center">
+                        <span class="text-3xl mr-2">📍</span> INFORMATIVO / EVENTO
+                    </h3>
+                    <ul class="list-none space-y-2 text-base">
+                        <li><strong>Obiettivo:</strong> Spiegare un evento o un prodotto con più <strong>calma</strong>.</li>
+                        <li><strong>Cosa contiene:</strong> Dettagli importanti: data, orario, indirizzo o un piccolo testo che spiega "cos'è".</li>
+                        <li class="bg-sky-50 p-2 rounded-lg mt-2 italic border-l-2 border-sky-300">
+                            **Esempio:** "Inaugurazione nuova pizzeria in Via Roma, 12, Sabato 10 Settembre."
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 3. Branding / Fidelizzazione -->
+                <div class="bg-white rounded-xl shadow-xl p-6 border-t-8 border-green-500 hover:shadow-2xl">
+                    <h3 class="text-2xl font-black mb-3 text-green-600 flex items-center">
+                        <span class="text-3xl mr-2">⭐</span> BRANDING / FIDELIZZAZIONE
+                    </h3>
+                    <ul class="list-none space-y-2 text-base">
+                        <li><strong>Obiettivo:</strong> Far conoscere il **marchio** (il *brand*) e far tornare il cliente.</li>
+                        <li><strong>Cosa contiene:</strong> La storia e i valori dell'azienda ("siamo sostenibili"). Immagini molto *belle* e logo grande.</li>
+                        <li class="bg-green-50 p-2 rounded-lg mt-2 italic border-l-2 border-green-300">
+                            **Esempio:** "La Pasticceria Rossi: la nostra qualità è la tua sicurezza da 70 anni."
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 4. Interattivo / Di Risposta (CTA) -->
+                <div class="bg-white rounded-xl shadow-xl p-6 border-t-8 border-amber-500 hover:shadow-2xl">
+                    <h3 class="text-2xl font-black mb-3 text-amber-600 flex items-center">
+                        <span class="text-3xl mr-2">👆</span> INTERATTIVO / DI RISPOSTA
+                    </h3>
+                    <ul class="list-none space-y-2 text-base">
+                        <li><strong>Obiettivo:</strong> Chiedere un'azione diretta (chiamare, online). Questa è la **CALL TO ACTION** (CTA).</li>
+                        <li><strong>Cosa contiene:</strong> Un **QR Code** da scannerizzare, un coupon da *ritagliare*, o un invito a chiamare un numero.</li>
+                        <li class="bg-amber-50 p-2 rounded-lg mt-2 italic border-l-2 border-amber-300">
+                            **Esempio:** "Scannerizza il codice e ricevi subito un buono da 5€ sul tuo prossimo acquisto!"
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Footer / Messaggio chiave -->
+        <footer class="bg-indigo-600 text-white rounded-2xl shadow-2xl p-8 md:p-12 text-center mt-12">
+            <span class="text-7xl mb-4 block animate-bounce">🎯</span>
+            <h2 class="text-3xl md:text-5xl font-black mb-4">IL VOLANTINO DEVE...</h2>
+            <p class="text-xl md:text-3xl font-semibold max-w-4xl mx-auto">
+                <strong class="uppercase">ATTIRARE L'ATTENZIONE</strong> e dare una sola idea principale, subito!
+            </p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
